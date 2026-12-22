@@ -58,6 +58,13 @@ body {
   overscroll-behavior: none;
 }
 
+/* Landing page only (#hero): the nav links glide to their section. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(#hero) {
+    scroll-behavior: smooth;
+  }
+}
+
 @layer components {
   .gradient-button {
     @apply mt-6 h-14 w-full rounded-[18px] bg-linear-to-b from-primary-light to-primary-dark font-bold text-white;
